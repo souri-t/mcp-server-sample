@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using ModelContextProtocol.Server;
 
-namespace McpTimeServer;
+namespace OwnMcpServer;
 
 [McpServerToolType]
 public static class TimeTools

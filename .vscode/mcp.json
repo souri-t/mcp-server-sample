@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"own-mcp-server": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"./OwnMcpServer.csproj"
+			]
+		}
+	},
+	"inputs": []
+}

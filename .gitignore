@@ -9,9 +9,6 @@ obj/
 *.userosscache
 *.sln.docstates
 
-# Visual Studio Code
-.vscode/
-
 # NuGetパッケージ
 *.nupkg
 # NuGet restore結果
