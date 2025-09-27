@@ -1,0 +1,37 @@
+# C# .NET Core / .NET Framework 用 .gitignore
+# Build結果
+bin/
+obj/
+
+# ユーザー固有ファイル
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# NuGetパッケージ
+*.nupkg
+# NuGet restore結果
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# その他
+*.log
+*.vspscc
+*.vssscc
+*.dbmdl
+*.pdb
+*.cache
+*.zip
+*.vs/
+
+# MacOS
+.DS_Store
+
+# Rider
+.idea/
+*.sln.iml
